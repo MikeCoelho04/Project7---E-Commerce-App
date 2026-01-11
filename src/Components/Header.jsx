@@ -16,7 +16,7 @@ function Header () {
           <a href="">Accessories</a>
           <a href="">Sale</a>
         </div>
-
+        
         <div className="search-buttons">
         
           <form action="">

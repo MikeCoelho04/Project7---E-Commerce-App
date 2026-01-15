@@ -1,0 +1,123 @@
+footer {
+  background-color: rgb(16, 24, 40);
+  color: white;
+  padding: 48px 344.5px;
+}
+
+footer > :first-child {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  gap: 32px;
+  margin-bottom: 32px;
+}
+
+.left-part > h4 {
+  background: linear-gradient(to right, oklch(0.546 0.245 262.881) 0%, oklch(0.558 0.288 302.321) 100%);
+  background-clip: text;
+  color: transparent;
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: 24px;
+  line-height: 32px;
+}
+
+.left-part > p {
+  color: rgb(153, 161, 175);
+  font-size: 14px;
+  margin: 16px 0;
+}
+.left-part a {
+  margin-right: 16px;
+}
+
+.right-part {
+  display: grid;
+  grid-template-columns: 1.3fr 1.3fr 1fr;
+  gap: 32px;
+  justify-content: space-between;
+}
+
+.right-part h5 {
+  color: rgb(255, 255, 255);
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.right-part ul {
+  list-style: none;
+  font-size: 15px;
+  color: rgb(209, 213, 219);
+}
+
+.right-part li {
+  margin-bottom: 8px;
+}
+
+.right-part p {
+  margin-bottom: 16px;
+  color: rgb(153, 161, 175);
+  font-size: 14px;
+}
+
+.right-part form > input {
+  box-sizing: border-box;
+  padding: 8px 16px;
+  color: rgb(255, 255, 255);
+  background-color: rgb(30, 41, 57);
+  border: none;
+  outline: none;
+  border-radius: 10px 10px 0 0;
+  text-align: center;
+  font-size: 14px;
+  width: 100%;
+}
+
+.right-part form > input::placeholder {
+  color: rgb(153, 161, 175);
+}
+
+.right-part form > button {
+  box-sizing: border-box;
+  color: rgb(255, 255, 255);
+  background-color: rgb(21, 93, 251);
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 0 0 10px 10px;
+  padding: 8px 16px;
+  border: none;
+  width: 100%;
+}
+
+.bottom-part {
+  border-top: 1px solid rgb(30, 41, 57);
+  padding-top: 32px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.bottom-part > p {
+  font-size: 14px;
+  color: rgb(153, 161, 175);
+}
+
+.bottom-part > ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  color: rgb(209, 213, 219);
+  font-size: 14px;
+}
+
+.bottom-part li:hover, .right-part li:hover {
+  color: white;
+  cursor: pointer;
+}
+
+footer svg {
+  color: rgb(209, 213, 219);
+}
+
+footer svg:hover {
+  color: white;
+  cursor: pointer;
+}

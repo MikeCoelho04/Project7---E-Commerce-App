@@ -1,11 +1,22 @@
+* {
+  font-family: "Open Sans";
+}
+
 header {
+  position: sticky;
+  top: 0;
+  background-color: white;
+  z-index: 999;
   display: flex;
   padding: 15px;
   justify-content: space-between;
-  border-bottom: 5px solid black;
+  align-items: center;
+  padding: 0 344.5px;
+  height: 64px;
+  border-bottom: 1px solid rgb(239, 239, 239);
 }
 
-header > h1  {
+.logo  {
   background: linear-gradient(to right, oklch(0.546 0.245 262.881) 0%, oklch(0.558 0.288 302.321) 100%);
   background-clip: text;
   color: transparent;
@@ -19,30 +30,37 @@ header > h1  {
   color: red;
 }
 
-.header-links > a {
+.header-links > * {
   text-decoration: none;
   color: rgb(54, 65, 83);
   line-height: 24px;
+  font-size: 15px;
+}
+
+.header-links > *:not(:last-child) {
+  margin-right: 32px;
 }
 
 .search-buttons {
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
+  align-items: center;
+  gap: 32px;
 }
 
 .search-buttons > form {
-  background-color: rgb(243, 244, 246);
+  background-color: rgb(239, 239, 239);
   border-radius: 24px;
   padding: 8px 16px;
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 8px;
+  color: rgb(10, 10, 10);
 }
 
 .search-buttons svg {
   background-color: transparent;
-  color: rgb(10, 10, 10);
   font-size: 14px;
 }
 
@@ -50,10 +68,53 @@ header > h1  {
   border: none;
   background-color: transparent;
   color: rgb(10, 10, 10);
-  font-size: 14px;
+  font-size: 13px;
+  outline: none;
+}
+
+.search-buttons input::placeholder {
+  color: rgba(0, 0, 0, 0.4);
+}
+
+.search-buttons > div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .search-buttons button {
   border: none;
   background-color: transparent;
+  padding: 8px;
+  width: 36px;
+  height: 36px;
+}
+
+.search-buttons button:hover {
+  background-color: rgb(239, 239, 239);
+  border-radius: 9999px;
+}
+
+.search-buttons button:not(:last-of-type) {
+  margin-right: 16px;
+}
+
+#cart-button {
+  position: relative;
+}
+
+#cart-button > span {
+  background-color: rgb(21, 93, 251);
+  width: 18px;
+  height: 18px;
+  font-size: 12px;
+  font-weight: 500;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 9999px;
+  position: absolute;
+  right: 0;
+  top: 3px;
 }

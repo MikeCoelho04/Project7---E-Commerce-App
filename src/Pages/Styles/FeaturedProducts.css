@@ -1,0 +1,46 @@
+#featured-products {
+  display: flex;
+  flex-direction: column;
+  padding: 64px 344.5px;
+  gap: 40px;
+  background-color: white;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.header div > h2 {
+  font-size: 36px;
+  font-weight: 500;
+  color: rgb(10, 10, 10);
+}
+
+.header div > span {
+  color: rgb(74, 85, 101);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.header > button {
+  border: none;
+  background: none;
+  font-size: 16px;
+  font-weight: 500;
+  color: rgb(21, 93, 251);
+}
+
+.header > button:hover {
+  color: rgb(20, 71, 230);
+  cursor: pointer;
+}
+
+#products-container {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}

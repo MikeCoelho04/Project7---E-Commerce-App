@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+#banner {
+  background-image: url('../../assets/images/banners/banner.jpg');
+  height: 524px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+}
+
+#banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: rgba(10, 13, 17, 0.6);
+}
+
+#banner > * {
+  z-index: 1;
+  position: relative;
+}
+
+#banner > div {
+  margin: 0 344.5px;
+  color: white;
+  width: 672px;
+}
+
+.banner-tag {
+  background-color: rgb(21, 93, 251);
+  font-size: 14px;
+  border-radius: 9999px;
+  padding: 4px 16px;
+}
+
+.banner-title {
+  font-size: 60px;
+  margin: 16px 0 22px 0;
+}
+
+.banner-description {
+  font-size: 18px;
+  color: rgb(229, 231, 235);
+  margin-bottom: 20px;
+}
+
+.banner-controls {
+  display: flex;
+  gap: 16px;
+}
+
+.banner-controls > * {
+  padding: 12px 32px;
+  font-weight: 600;
+  border-radius: 10px;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.banner-controls > :first-child {
+  background-color: white;
+  color: rgb(16, 24, 40);
+  border: 2px solid white;
+}
+
+.banner-controls > :last-child {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.banner-controls > :first-child:hover {
+  background-color: transparent;
+  color: white;
+  border-color: white;
+}
+
+.banner-controls > :last-child:hover {
+  background-color: white;
+  color: rgb(16, 24, 40);
+}

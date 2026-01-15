@@ -1,0 +1,57 @@
+.product-container {
+  border: 1px solid rgb(106, 114, 130);
+  border-radius: 16px;
+}
+
+.top-container {
+  position: relative;
+}
+
+.product-image {
+  max-width: 100%;
+  border-bottom: 1px solid rgb(106, 114, 130);
+}
+
+.discount-tag {
+  position: absolute;
+  padding: 4px 12px;
+  color: white;
+  background-color: rgb(251, 44, 54);
+  font-size: 14px;
+  border-radius: 9999px;
+  left: 10px;
+  top: 10px;
+}
+
+.product-details {
+  padding: 16px;
+}
+
+.product-category {
+  text-transform: uppercase;
+  color: rgb(106, 114, 130);
+  font-size: 12px;
+}
+
+.product-title {
+  font-size: 16px;
+  color: rgb(10, 10, 10);
+  font-weight: 500;
+}
+
+.prices {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.discounted-price {
+  font-size: 18px;
+  color: rgb(16, 24, 40);
+}
+
+.original-price {
+  font-size: 14px;
+  color: rgb(106, 114, 130);
+  text-decoration: line-through;
+}

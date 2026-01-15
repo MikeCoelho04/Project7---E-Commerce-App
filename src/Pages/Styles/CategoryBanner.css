@@ -1,0 +1,36 @@
+.category-banner {
+  padding: 64px 344.5px;
+  background: linear-gradient(to right, oklch(0.546 0.245 262.881) 0%, oklch(0.558 0.288 302.321) 100%);
+}
+
+.category-banner > div {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 13px;
+}
+
+.nav-link {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: white;
+}
+
+.category-banner span {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  margin: 0 8px;
+}
+
+.category-banner > h3 {
+  font-size: 48px;
+  font-weight: 600;
+  color: white;
+  margin: 16px 0;
+}
+
+.category-banner > p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 18px;
+}

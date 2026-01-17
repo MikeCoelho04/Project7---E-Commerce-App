@@ -9,17 +9,22 @@ function Accessories () {
 
   return(
     <>
-      <CategoryBanner category={'Accessories'} />
+      <CategoryBanner category={'Accessories'} description={'Discover the best accessories products.'} />
 
       <section id="featured-products">
 
-        <span className="category-filter">3 Products found</span>
+        <span className="category-filter" >19 Products found</span>
 
         <div id="products-container">
 
-          <Products start={0} end={3} link={'https://dummyjson.com/products/category/womens-jewellery'} />
+          <Products link={'https://dummyjson.com/products/category/mens-watches'} />
 
-          <Products start={0} end={10} link={'https://dummyjson.com/products/category/womens-watches'} />
+          <Products link={'https://dummyjson.com/products/category/womens-watches'} />
+
+          <Products link={'https://dummyjson.com/products/category/womens-jewellery'} />
+
+          <Products link={'https://dummyjson.com/products/category/sunglasses'} />
+
 
         </div>
 

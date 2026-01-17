@@ -87,3 +87,19 @@
   background-color: white;
   color: rgb(16, 24, 40);
 }
+
+@media only screen and (max-width: 1900px) {
+  
+  #banner > div {
+    margin: 0 150px;
+  }  
+
+}
+
+@media only screen and (max-width: 1200px) {
+  
+  #banner > div {
+    margin: 0 20px;
+  }
+
+}

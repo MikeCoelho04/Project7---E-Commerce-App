@@ -9,7 +9,7 @@ function Bags () {
 
   return(
     <>
-      <CategoryBanner category={'Bags'} />
+      <CategoryBanner category={'Bags'} description={'Discover the best bags.'} />
 
       <section id="featured-products">
 

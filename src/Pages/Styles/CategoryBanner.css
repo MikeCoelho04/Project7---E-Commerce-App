@@ -34,3 +34,19 @@
   color: rgba(255, 255, 255, 0.9);
   font-size: 18px;
 }
+
+@media only screen and (max-width: 1900px) {
+  
+  .category-banner {
+    padding: 64px 150px;
+  }  
+
+}
+
+@media only screen and (max-width: 1200px) {
+  
+  .category-banner {
+    padding: 64px 20px;
+  }
+
+}

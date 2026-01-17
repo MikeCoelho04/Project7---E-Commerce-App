@@ -121,3 +121,30 @@ footer svg:hover {
   color: white;
   cursor: pointer;
 }
+
+@media only screen and (max-width: 1900px) {
+  
+  footer {
+    padding: 48px 150px;
+  }  
+
+}
+
+@media only screen and (max-width: 1200px) {
+  
+  footer {
+    padding: 48px 20px;
+  }
+
+}
+
+@media only screen and (max-width: 600px) {
+
+  .right-part {
+    display: grid;
+    grid-template-columns: 1.3fr 1.3fr 1fr;
+    gap: 12px;
+    justify-content: space-between;
+  }
+
+}

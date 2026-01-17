@@ -9,15 +9,19 @@ function Fashion () {
 
   return(
     <>
-      <CategoryBanner category={'Fashion'} />
+      <CategoryBanner category={'Fashion'} description={'Discover the best model shirts.'} />
 
       <section id="featured-products">
 
-        <span className="category-filter">5 Products found</span>
+        <span className="category-filter">25 Products found</span>
 
         <div id="products-container">
 
-          <Products start={0} end={5} link={'https://dummyjson.com/products/category/mens-shirts'} />
+          <Products link={'https://dummyjson.com/products/category/mens-shirts'} />
+          <Products link={'https://dummyjson.com/products/category/womens-dresses'} />
+          <Products link={'https://dummyjson.com/products/category/tops'} />
+          <Products link={'https://dummyjson.com/products/category/mens-shoes'} />
+          <Products link={'https://dummyjson.com/products/category/womens-shoes'} />
 
         </div>
 

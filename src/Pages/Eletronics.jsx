@@ -9,15 +9,19 @@ function Eletronics () {
 
   return(
     <>
-      <CategoryBanner category={'Eletronics'} />
+      <CategoryBanner category={'Eletronics'} description={'Discover the best electronic products with cutting-edge technology.'} />
 
       <section id="featured-products">
 
-        <span className="category-filter">9 Products found</span>
+        <span className="category-filter">24 Products found</span>
 
         <div id="products-container">
 
-          <Products start={0} end={16} link={'https://dummyjson.com/products/category/smartphones'} />
+          <Products link={'https://dummyjson.com/products/category/smartphones'} />
+
+          <Products link={'https://dummyjson.com/products/category/tablets'} />
+
+          <Products link={'https://dummyjson.com/products/category/laptops'} />
 
         </div>
 

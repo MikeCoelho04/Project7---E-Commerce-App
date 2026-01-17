@@ -2,7 +2,7 @@ import { Link } from 'react-router'
 import '../Pages/Styles/Product.css'
 import '../Pages/Styles/CategoryBanner.css'
 
-function CategoryBanner ( { category }) {
+function CategoryBanner ( { category, description }) {
 
   return(
     <section className='category-banner'>
@@ -15,8 +15,7 @@ function CategoryBanner ( { category }) {
 
       <h3>{category}</h3>
 
-      <p>Discover the best electronic products with cutting-edge technology.
-</p>
+      <p>{description}</p>
 
     </section>
   )

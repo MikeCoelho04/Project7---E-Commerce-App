@@ -65,6 +65,7 @@
   
   #featured-products {
     padding: 64px 20px;
+    gap: 20px;
   }
 
 }
